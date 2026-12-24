@@ -1,4 +1,4 @@
-# mex_ag_labor_in_us
+# Plants, Land, Labor
 analysis of Mexican agricultural labor in the United States
 
 # Figura 2 / Figure 2
