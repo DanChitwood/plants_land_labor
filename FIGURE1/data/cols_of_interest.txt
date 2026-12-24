@@ -1,0 +1,14 @@
+Raza primaria
+Estado
+Municipio
+Altitud
+Longitud
+Latitud
+Usos
+Usos del grano
+Época de siembra_uniformizada1
+Época de siembra_uniformizada2
+Época de cosecha_uniformizada1
+Época de cosecha_uniformizada2
+Sistema de Cultivo
+Indicar cultivos asociados en el policultivo
